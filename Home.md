@@ -5,24 +5,34 @@
 栗子：
 
 Owner：Ben
+
 To praise:Xiaohang
+
 For what he/she did right:吃完了我打的饭
+
 How good you feel: 离胖子只差一个APP的距离~罪过
 
 To praise:Meiling
+
 For what he/she did right:文具委员，有求必应
+
 How good you feel:借只笔需要还？不用！
 ***
 
 
 
 Owner：Xiaohang
+
 To praise:ben
+
 For what he/she did right:帮我打饭
+
 How good you feel:饭多的我都吃不完
 
 To praise:JACK
+
 For what he/she did right:平板直撑
+
 How good you feel:厉害！果然是带过娃的，就是不一样！
 
 
