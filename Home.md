@@ -4,6 +4,7 @@
      3. 个人都拥有一个主页面以添加日志，并且可以查看所获赞数，及点赞数
 
 栗子：
+
 Owner：Ben
 
 To praise:Xiaohang
