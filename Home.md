@@ -3,6 +3,7 @@
      2. 支持周点赞，月点赞，年点赞排行（点赞和被赞都应该参与排行）
      3. 个人都拥有一个主页面以添加日志，并且可以查看所获赞数，及点赞数
 栗子：
+
 Owner：Ben
 To praise:Xiaohang
 For what he/she did right:吃完了我打的饭
