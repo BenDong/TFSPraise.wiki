@@ -14,3 +14,5 @@ We use Kernel technical to solve Dependency injection:
 https://github.com/ninject/Ninject/wiki/Modules-and-the-Kernel or http://www.ninject.org/wiki.html
 
 Please read them as enough as you need.
+
+http://www.wix.com/new/vertical?ref=acquisition
